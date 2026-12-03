@@ -58,7 +58,7 @@ ax.legend(loc='lower right', fontsize=9)
 fig.savefig(os.path.join(SAIDA, 'fig_neutras_periodo.png'), dpi=300, bbox_inches='tight')
 
 # Figura C: ganho por estrato (mediana e IIQ), Tabela 4.4
-grupos = [('Ajuste dos concorrentes descrito', [('Sim', 9, 12.5, 3.6, 29.5), ('Parcial', 17, 33.4, 12.4, 50.9), ('Não', 40, 29.0, 8.6, 45.1)]),
+grupos = [('Ajuste dos concorrentes descrito', [('Sim', 9, 12.5, 3.6, 29.5), ('Parcial', 17, 33.4, 12.4, 50.9), ('Não', 41, 28.8, 7.8, 43.4)]),
           ('Nº de concorrentes', [('1–2', 13, 31.9, 12.9, 34.6), ('3–4', 29, 24.4, 8.9, 39.6), ('5 ou mais', 22, 24.1, 6.8, 63.5)]),
           ('Compara com ingênuo', [('Sim', 5, 22.8, 4.3, 28.8), ('Não', 62, 29.3, 8.1, 43.5)]),
           ('Validação', [('Origem móvel', 7, 24.4, 14.2, 27.1), ('Holdout único', 44, 31.9, 11.4, 51.2), ('Não clara', 16, 23.4, 2.8, 33.5)])]
