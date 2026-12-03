@@ -12,6 +12,7 @@ Dados, código e materiais da revisão sistemática que avalia se há consenso, 
 | `notebooks/` | `sintese_revisao.ipynb` | Código que gera, a partir de `dados/fichamento.xlsx`, todas as tabelas e as figuras 4.2 e 4.5 do artigo |
 | `figuras/` | `prisma.py`, `figs_resultados.py` | Scripts do fluxograma PRISMA (Figura 4.1) e das figuras 4.3, 4.4 e 4.6, com as imagens geradas |
 | `suplementar/` | `material_suplementar.xlsx` | Material suplementar do artigo (estudos incluídos com características, indicadores de rigor e resultados, excluídos no texto completo e textos não obtidos) |
+| `suplementar/` | `Supplementary_Material.xlsx` | Versão em inglês do material suplementar, que acompanha a versão em inglês do artigo |
 
 ## Como reproduzir
 
@@ -28,6 +29,11 @@ Os valores das figuras 4.1, 4.3, 4.4 e 4.6 estão escritos nos scripts da pasta 
 - Foram retiradas da base publicada as colunas de notas de trabalho do revisor (observações livres, achado principal, alerta de qualidade abandonado no protocolo, conferência e caminho do arquivo PDF). Nenhuma delas é usada nas análises.
 - Os resumos dos registros e os textos completos dos estudos não são redistribuídos, por restrições de direitos autorais. Cada registro traz o DOI, quando disponível.
 
+## Versões
+
+- 1.1 (03/12/2026): o estudo R18689802 passou a ter o ajuste dos concorrentes classificado como "Não" (campo antes vazio), o valor "parcial" foi padronizado como "Parcial" e a Figura 4.6 foi regenerada (estrato "Não" com n = 41 e mediana 28,8%). Inclusão do material suplementar em inglês. Nenhuma conclusão do artigo muda.
+- 1.0 (26/11/2026): versão inicial.
+
 ## Licença
 
 Código (`notebooks/` e `figuras/*.py`): licença MIT, ver `LICENSE`. Dados, protocolo e material suplementar: CC BY 4.0, ver `LICENSE-DADOS.md`.
@@ -36,4 +42,4 @@ Código (`notebooks/` e `figuras/*.py`): licença MIT, ver `LICENSE`. Dados, pro
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24561421.svg)](https://doi.org/10.5281/zenodo.24561421)
 
-Silva, A. e Becho, J. (2026). *Existe um método superior para prever a demanda de gás natural? Consenso e comparabilidade em uma revisão sistemática – dados e código* (versão 1.0). Zenodo. https://doi.org/10.5281/zenodo.24561421
+Silva, A. e Becho, J. (2026). *Existe um método superior para prever a demanda de gás natural? Consenso e comparabilidade em uma revisão sistemática – dados e código* (versão 1.1). Zenodo. https://doi.org/10.5281/zenodo.24561421

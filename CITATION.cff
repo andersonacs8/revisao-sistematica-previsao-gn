@@ -13,8 +13,8 @@ authors:
     affiliation: "Universidade Federal de Minas Gerais"
     orcid: "https://orcid.org/0000-0002-9822-754X"
 
-version: "1.0"
-date-released: "2026-11-26"
+version: "1.1"
+date-released: "2026-12-03"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/andersonacs8/revisao-sistematica-previsao-gn"
 keywords:
